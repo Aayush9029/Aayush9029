@@ -6,7 +6,7 @@ The GitHub profile README for `Aayush9029`. GitHub shows `README.md` at the top 
 
 | Part | Role |
 |------|------|
-| `README.md` | The profile: intro, skill icons (skillicons.dev), badges for the Homebrew tap, the website, apps, PyPI, and Raycast, and the SSH public key |
+| `README.md` | The profile: intro, skill icons (skillicons.dev), and badges for the Homebrew tap, the website, apps, PyPI, and Raycast |
 | `img/` | Images for the README |
 
 ## Rules

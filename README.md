@@ -25,9 +25,3 @@ this is where i share solutions to problems i’ve encountered
   <a href="https://pypi.org/user/Aayush9029/"><img src="https://img.shields.io/badge/PyPi-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPi"></a>
   <a href="https://www.raycast.com/Aayush9029"><img src="https://img.shields.io/badge/Raycast-FF6363?style=flat-square&logo=raycast&logoColor=white" alt="Raycast"></a>
 </p>
-
----
-
-<p align="center">
-  <code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAYZc3gwN28x8oqxHvtwzYyV531A4OCPYBnPTcUHkKOR</code>
-</p>
